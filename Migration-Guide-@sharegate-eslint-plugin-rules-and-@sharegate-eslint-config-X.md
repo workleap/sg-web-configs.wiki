@@ -72,3 +72,18 @@ module.exports = {
 +        "plugin:@sharegate/nextjs"
     ],
 ```
+
+## ⚠️The strict package no longer exists.⚠️
+You need to manually add the `@sharegate/prefer-cx` rule to your configuration instead
+
+```diff
+    extends: [
+-        "@sharegate/eslint-config-strict",
+    ],
++    "plugins": [
++       "@sharegate"
++    ],
+    "rules": {
++       "@sharegate/prefer-cx": "warn"
+    }
+```
