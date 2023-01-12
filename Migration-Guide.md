@@ -1,4 +1,27 @@
-## @sharegate/browserslist-config-recommended
+# @sharegate/browserslist-config-recommended
+
+1. Start by changing the dev dependencies in your package json. Then, run your install command `npm i` or `yarn`.
+```diff
+-"@sharegate/browserslist-config-recommended": "3.0.0"
++"@sharegate/browserslist-config": "[CURRENT_VERSION]"
+```
+
+2. Modify your browserslist config to extends the proper package
+
+**In your `package.json` file**
+```diff
+"browserslist": [
+-    "extends @sharegate/browserslist-config-recommended"
++    "extends @sharegate/browserslist-config"
+]
+```
+
+**Or in your `.browserlistrc` file**
+```diff
+-extends @sharegate/browserslist-config-recommended
++extends @sharegate/browserslist-config
+```
+
 
 ## @sharegate/stylelint-config-recommended
 
