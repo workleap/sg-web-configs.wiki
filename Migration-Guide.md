@@ -1,51 +1,10 @@
-# @sharegate/eslint-plugin-rules
+# @sharegate/eslint-plugin-rules and @sharegate/eslint-config-X
 
-1. Start by changing the dev dependencies in your package json. Then, run your install command `npm i` or `yarn`.
-```diff
--"@sharegate/eslint-plugin-rules": "1.4.0"
-+"@sharegate/eslint-plugin": "[CURRENT_VERSION]"
-```
+[Guide](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide-@sharegate-eslint-plugin-rules-and-@sharegate-eslint-config-X)
 
-2. Modify your eslint config to extends the proper plugin
+# @sharegate/stylelint-config-recommended
 
-**In your `.eslintrc.js` file**
-```diff
-/** @type {import('eslint').Linter.Config} */
-module.exports = {
--    plugins: ["@sharegate/rules"],
-+    plugins: ["@sharegate"],
-     rules: {
--        "@sharegate/rules/prefer-cx": "warn",
-+        "@sharegate/prefer-cx": "warn",
-     }
+[Guide](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide---@sharegate-stylelint-config-recommended)
 
-};
-```
-
-# @sharegate/eslint-config-X
-
-We decided to merge all the following packages: 
-- `@sharegate/eslint-config-lodash`
-- `@sharegate/eslint-config-nextjs`
-- `@sharegate/eslint-config-react`
-- `@sharegate/eslint-config-recommended`
-- `@sharegate/eslint-plugin-rules`
-- `@sharegate/eslint-config-sort-imports`
-- `@sharegate/eslint-config-strict`
-- `@sharegate/eslint-config-typescript`
-
-into `@sharegate/eslint-plugin`. This greatly reduce the number of dependencies that you need to add to your project, and simplifie the usage and maintenance by a lot. 
-
-1. Start by changing the dev dependencies in your package json. Then, run your install command `npm i` or `yarn`.
-```diff
-- "@sharegate/eslint-config-lodash": "1.1.0",
-- "@sharegate/eslint-config-nextjs": "3.0.1",
-- "@sharegate/eslint-config-react": "3.0.1",
-- "@sharegate/eslint-config-recommended": "3.0.1",
-- "@sharegate/eslint-config-sort-imports": "1.1.0",
-- "@sharegate/eslint-config-strict": "1.1.0",
-- "@sharegate/eslint-config-typescript": "4.0.1",
-+ "@sharegate/eslint-plugin": "[CURRENT_VERSION]"
-```
-
-2. Then, in your
+# @sharegate/browserslist-config-recommended
+[Guide](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide---@sharegate-browserslist-config-recommended)
