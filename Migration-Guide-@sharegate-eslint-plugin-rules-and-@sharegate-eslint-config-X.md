@@ -12,7 +12,7 @@ We decided to merge all the following packages:
 
 into `@sharegate/eslint-plugin`.
 
-# Reasons for the changes
+# Reason of the changes
  This greatly reduce the number of dependencies that you need to add to your project, and simplify the usage and maintenance by a lot. 
 
 # Migration Steps for @sharegate/eslint-plugin-rules
