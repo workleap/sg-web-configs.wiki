@@ -1,0 +1,2 @@
+- [Home ](https://github.com/gsoft-inc/sg-web-configs/wiki)
+- [Migration Guide](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide)
