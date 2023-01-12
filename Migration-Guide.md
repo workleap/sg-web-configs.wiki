@@ -45,4 +45,25 @@ module.exports = {
 
 # @sharegate/eslint-plugin-rules
 
+1. Start by changing the dev dependencies in your package json. Then, run your install command `npm i` or `yarn`.
+```diff
+-"@sharegate/eslint-plugin-rules": "1.4.0"
++"@sharegate/eslint-plugin": "[CURRENT_VERSION]"
+```
+
+**In your `.eslintrc.js` file**
+```diff
+/** @type {import('eslint').Linter.Config} */
+module.exports = {
+-    plugins: ["@sharegate/rules"],
++    plugins: ["@sharegate"],
+     rules: {
+-        "@sharegate/rules/prefer-cx": "warn",
++        "@sharegate/prefer-cx": "warn",
+     }
+
+};
+```
+
+
 # @sharegate/eslint-config-X
