@@ -25,6 +25,24 @@
 
 # @sharegate/stylelint-config-recommended
 
+1. Start by changing the dev dependencies in your package json. Then, run your install command `npm i` or `yarn`.
+```diff
+-"@sharegate/stylelint-config-recommended": "6.0.0"
++"@sharegate/stylelint-plugin": "[CURRENT_VERSION]"
+```
+
+2. Modify your stylelint config to extends the proper package
+
+**In your `.stylelintrc.js` file**
+```diff
+/** @type {import('stylelint').Config} */
+module.exports = {
+-    extends: "@sharegate/stylelint-config-recommended",
++    extends: "@sharegate/stylelint-config",
+    defaultSeverity: "warning",
+};
+```
+
 # @sharegate/eslint-plugin-rules
 
 # @sharegate/eslint-config-X
