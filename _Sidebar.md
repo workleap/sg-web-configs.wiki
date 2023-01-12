@@ -1,2 +1,5 @@
 - [Home ](https://github.com/gsoft-inc/sg-web-configs/wiki)
 - [Migration Guide](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide)
+    - [Stylelint](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide---@sharegate-stylelint-config-recommended)
+    - [Eslint](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide-@sharegate-eslint-plugin-rules-and-@sharegate-eslint-config-X)
+    - [Browserslist](https://github.com/gsoft-inc/sg-web-configs/wiki/Migration-Guide---@sharegate-browserslist-config-recommended)
