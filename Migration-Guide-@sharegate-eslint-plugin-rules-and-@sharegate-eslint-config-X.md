@@ -53,4 +53,22 @@ module.exports = {
 + "@sharegate/eslint-plugin": "[CURRENT_VERSION]"
 ```
 
-2. Then, in your
+2. Modify your eslint config to extends the proper configurations
+
+**In your `.eslintrc.js` file**
+```diff
+    extends: [
+-        "@sharegate/eslint-config-recommended",
+-        "@sharegate/eslint-config-typescript"
+-        "@sharegate/eslint-config-sort-imports",
+-        "@sharegate/eslint-config-lodash",
+-        "@sharegate/eslint-config-strict",
+-        "@sharegate/eslint-config-nextjs",
++        "plugin:@sharegate/core", /* RECOMMENDED HAS BEEN RENAMED TO CORE */ 
++        "plugin:@sharegate/typescript",
++        "plugin:@sharegate/sort-imports",
++        "plugin:@sharegate/react",
++        "plugin:@sharegate/lodash",
++        "plugin:@sharegate/nextjs"
+    ],
+```
