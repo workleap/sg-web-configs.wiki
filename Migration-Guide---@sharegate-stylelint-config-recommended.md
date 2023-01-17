@@ -20,7 +20,7 @@ The stylelintconfig had the "recommended" word in the package name. Therefore, i
 /** @type {import('stylelint').Config} */
 module.exports = {
 -    extends: "@sharegate/stylelint-config-recommended",
-+    extends: "@sharegate/stylelint-config",
++    extends: "@sharegate/stylelint-plugin",
     defaultSeverity: "warning",
 };
 ```
